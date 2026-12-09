@@ -9,7 +9,7 @@
     "@lyssal/ajax-page-loader": "~0.1",
     "font-awesome": "^4.7.0",
     "foundation-sites": "^6.5.0",
-    "gulp": "^4.0.0",
+    "gulp": "^5.0.1",
     "gulp-clean-css": "^3.10.0",
     "gulp-concat": "^2.6.1",
     "gulp-plumber": "^1.2.0",
